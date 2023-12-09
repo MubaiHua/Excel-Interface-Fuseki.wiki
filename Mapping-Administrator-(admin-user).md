@@ -1,7 +1,7 @@
 # Functionality Overview
 As a mapping administrator, you have administrator rights to do the following
 * Upload databases to our website and manage them
-* Create mapping from a database you uploaded
+* Create mappings from a database you uploaded
 
 
 # Upload and Manage a Database
@@ -14,6 +14,7 @@ You can manage all the databases you upload in the overview section
 
 ![image](https://github.com/MubaiHua/CS130-Group-Project/assets/91768304/28e60220-b6f3-4b7f-9daa-b3eeeb466bee)
 
+# Create Mappings
 There are two ways providing for you to create mappings. If you are not familiar with writing SPARQL queries, you can choose Create Mapping in the dashboard and use our interactive UI to achieve your goal. If you are an expert on SPARQL, we recommend you creating mappings in Create Custom Mapping section
 
 
@@ -33,13 +34,11 @@ There are two ways providing for you to create mappings. If you are not familiar
 5. This is your query.
 ![image](https://github.com/MubaiHua/CS130-Group-Project/assets/91768304/3b88c2a3-cf9d-4ed7-82a0-8a2829d21f82)
 
-## Create Custom Mapping
-
+## Create Custom Mapping:
 Type you SPARQL code here to create a mapping from a certain database
 ![image](https://github.com/MubaiHua/CS130-Group-Project/assets/91768304/36a30e78-100f-47ca-9933-0373d0680080)
 
 ## View the Mappings
-
 You can view all of the mappings you created under Mapping in the dashboard
 ![image](https://github.com/MubaiHua/CS130-Group-Project/assets/91768304/5a07c7e4-ba78-4a12-920b-1a4cdb32c19f)
 
