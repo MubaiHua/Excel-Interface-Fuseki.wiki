@@ -8,3 +8,4 @@
 
 ![image](https://github.com/MubaiHua/CS130-Group-Project/assets/91768304/721d672b-5e4d-4a8e-8f6c-3f5d078704dd)
 
+* After signup, go to your email and find the activation email, follow the steps to activate your account and login
